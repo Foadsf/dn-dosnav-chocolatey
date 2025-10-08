@@ -20,7 +20,10 @@ Simply navigate to any directory in your terminal and run 'dn' to start.</descri
     <licenseUrl>https://www.ritlabs.com/download/dn/</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <dependencies>
-      <dependency id="dosbox-x" />
+      <dependency id="dosbox-x" version="2024.3.1" />
     </dependencies>
   </metadata>
+  <files>
+    <file src="tools\**" target="tools" exclude="**\.git;**\.gitignore;**\*.md" />
+  </files>
 </package>
