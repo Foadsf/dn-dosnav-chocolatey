@@ -81,7 +81,7 @@ To avoid modifying your host system during testing, you can use **Sandboxie-Plus
 1. **Create a new sandbox** (example: `DNTest`) from the Sandboxie-Plus GUI or command line.
    ```powershell
    "C:\Program Files\Sandboxie-Plus\Start.exe" /box:DNTest powershell.exe
-````
+   ```
 
 2. **Inside the sandboxed PowerShell**, install your local package:
 
