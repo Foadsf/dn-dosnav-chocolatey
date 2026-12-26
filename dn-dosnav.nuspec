@@ -1,15 +1,15 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>dn-dosnav</id>
-    <version>1.51.0</version>
+    <version>1.51.0.20261226</version>
     <title>DOS Navigator (DN) + DOSBox-X Launcher</title>
     <authors>RITLabs</authors>
     <owners>Foadsf</owners>
     <projectUrl>https://github.com/Foadsf/dn-dosnav-chocolatey</projectUrl>
-    <projectSourceUrl>https://github.com/Foadsf/dn-dosnav-chocolatey</projectSourceUrl>
     <packageSourceUrl>https://github.com/Foadsf/dn-dosnav-chocolatey</packageSourceUrl>
-    <docsUrl>https://www.ritlabs.com/download/dn/</docsUrl>
+    <docsUrl>https://github.com/Foadsf/dn-dosnav-chocolatey#readme</docsUrl>
+    <bugTrackerUrl>https://github.com/Foadsf/dn-dosnav-chocolatey/issues</bugTrackerUrl>
     <description>DOS Navigator 1.51 is a classic dual-pane file manager for DOS, packaged with a convenient launcher that runs it in DOSBox-X.
 
 The launcher automatically mounts your current working directory as C: and the DN installation directory as D:, allowing you to manage files seamlessly.
@@ -17,8 +17,13 @@ The launcher automatically mounts your current working directory as C: and the D
 Simply navigate to any directory in your terminal and run 'dn' to start.</description>
     <summary>Classic DOS dual-pane file manager with DOSBox-X integration</summary>
     <tags>dos dn dos-navigator file-manager dosbox-x portable tui admin</tags>
-    <licenseUrl>https://www.ritlabs.com/download/dn/</licenseUrl>
+    <licenseUrl>https://github.com/Foadsf/dn-dosnav-chocolatey#license</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <releaseNotes>## Version 1.51.0.20261226
+- Updated docsUrl and licenseUrl to reliable GitHub endpoints and added bugTrackerUrl
+- Removed duplicate projectSourceUrl (CPMR0041)
+- Updated VERIFICATION.txt with verified SHA256 checksum
+- Cleaned up downloaded archive after extraction</releaseNotes>
     <dependencies>
       <dependency id="dosbox-x" version="2024.3.1" />
     </dependencies>

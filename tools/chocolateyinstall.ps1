@@ -50,7 +50,9 @@ $params = @{
 
 Get-ChocolateyWebFile @params
 
-Get-ChocolateyUnzip -FileFullPath (Join-Path $toolsDir 'dn151.zip') -Destination (Join-Path $toolsDir 'dn151')
+$zipPath = Join-Path $toolsDir 'dn151.zip'
+Get-ChocolateyUnzip -FileFullPath $zipPath -Destination (Join-Path $toolsDir 'dn151')
+Remove-Item -LiteralPath $zipPath -Force -ErrorAction SilentlyContinue
 
 # Create launcher that detects DOSBox-X dynamically
 $launcher = @'

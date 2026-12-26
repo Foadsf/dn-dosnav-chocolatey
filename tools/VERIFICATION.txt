@@ -1,10 +1,14 @@
-DN 1.51 is downloaded from the official vendor:
+VERIFICATION
+
+DOS Navigator (DN) 1.51 is downloaded from the official vendor:
 https://www.ritlabs.com/download/dn/dn151.zip
 
 To verify:
-1) Download the ZIP manually and compute hash:
+1) Download the ZIP manually from the URL above.
+2) Compute the SHA256 hash:
    - PowerShell: Get-FileHash -Algorithm SHA256 dn151.zip
-2) Put the value as 'sha256:...' in chocolateyinstall.ps1 ($checksum).
+   - Expected: F6DEE3904945A2F390F8576A5D18D83446F4554E43D6F0A3C75F8AA5B570D7D9
 
-The launcher batch only calls locally installed DOSBox-X and the DN.COM
+The checksum is verified automatically by tools\chocolateyinstall.ps1.
+The launcher batch only invokes locally installed DOSBox-X and DN.COM
 extracted to tools\dn151. No system changes are made beyond Chocolatey files.
